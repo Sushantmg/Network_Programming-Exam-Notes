@@ -1,7 +1,7 @@
 # Network Programming (CMP 380) — Study Materials
 
 Course: **CMP 380 Network Programming** — Pokhara University (BE IT / BE Software Engineering)
-Prepared: August 2026 · from your study resources in `~/Downloads`
+Compiled: August 2026 · from lecture notes, RFCs, man pages and vendor documentation
 
 ## What's in this folder
 
